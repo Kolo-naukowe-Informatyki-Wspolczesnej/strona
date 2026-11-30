@@ -1,0 +1,14 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/esp32-robot.html"
+    ]
+  },
+  {
+    "listing": "/article.html",
+    "items": [
+      "/article/sample.html"
+    ]
+  }
+]
