@@ -1,0 +1,24 @@
+# Katalogi budowania i cache Quarto
+/.quarto/
+/_site/
+/docs/
+
+# Pliki tymczasowe i cache
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Edytory i IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Środowiska Python / R (gdyby w przyszłości pojawiły się bloki kodu)
+.venv/
+venv/
+__pycache__/
+.Rproj.user/
+.Rhistory
+.RData

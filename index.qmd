@@ -1,0 +1,118 @@
+---
+title: "Koło Naukowe Informatyki Współczesnej"
+subtitle: "Wydział Nauk Technicznych i Ekonomicznych • Collegium Witelona w Legnicy"
+page-layout: full
+---
+
+![Gry i VR](https://img.shields.io/badge/Gry%20i%20VR-8957e5?style=for-the-badge)
+![Grafika 2D i 3D](https://img.shields.io/badge/Grafika%202D%20i%203D-db61a2?style=for-the-badge)
+![Druk 3D](https://img.shields.io/badge/Druk%203D-FA6831?style=for-the-badge)
+![Mikrokontrolery](https://img.shields.io/badge/Mikrokontrolery-00979D?style=for-the-badge)
+
+## O nas
+
+Jesteśmy **Kołem Naukowym Informatyki Współczesnej** działającym przy Zakładzie Informatyki na Wydziale Nauk Technicznych i Ekonomicznych Collegium Witelona.
+
+Tworzą nas pasjonaci **gier komputerowych**, **VR**, **grafiki 2D i 3D**, **druku 3D** oraz **mikrokontrolerów**.
+
+::: {.callout-note}
+Działamy przy Zakładzie Informatyki, ale nasze projekty łączą informatykę z grafiką, elektroniką i drukiem 3D.
+:::
+
+## Nasza misja
+
+> **Rozwijamy pasje technologiczne w praktyce, nie tylko na zajęciach.**
+
+Tworzymy przestrzeń do wymiany wiedzy i doświadczeń oraz realizacji projektów, które łączą teorię z praktyką.
+
+### Czym się zajmujemy
+
+:::: {.columns}
+
+::: {.column width="48%"}
+__Gry i VR__
+
+Projektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości.
+
+---
+
+__Druk 3D__
+
+Projektujemy i drukujemy własne modele, a pliki gromadzimy w repozytoriach koła.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+__Grafika__
+
+Tworzymy modele, tekstury i animacje 2D i 3D.
+
+---
+
+__Mikrokontrolery__
+
+Budujemy urządzenia i prototypy sterowane programowo.
+:::
+
+::::
+
+### Nasze cele
+
+:::: {.columns}
+
+::: {.column width="48%"}
+* **1. Praktyka:** rozwijamy umiejętności techniczne członków koła.
+* **2. Współpraca:** dzielimy się wiedzą i pracujemy wspólnie nad projektami.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+* **3. Innowacje:** realizujemy przedsięwzięcia łączące różne dziedziny informatyki.
+* **4. Doświadczenie:** budujemy portfolio przydatne w pracy zawodowej.
+:::
+
+::::
+
+::: {.callout-tip}
+## Chcesz dołączyć?
+Napisz do nas: [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow@collegiumwitelona.pl) lub odwiedź zakładkę [Kontakt](kontakt.qmd).
+:::
+
+
+## Technologie
+
+::: {.panel-tabset}
+
+## Gry i VR
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/Meta%20Quest-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Quest">
+</p>
+
+## Mikrokontrolery i elektronika
+<p>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP8266">
+  <img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE">
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO">
+</p>
+
+## Druk 3D
+<p>
+  <img src="https://img.shields.io/badge/Prusa-FA6831?style=for-the-badge&logo=prusa&logoColor=white" alt="Prusa">
+  <img src="https://img.shields.io/badge/PrusaSlicer-FA6831?style=for-the-badge&logo=prusa&logoColor=white" alt="PrusaSlicer">
+  <img src="https://img.shields.io/badge/Bambu%20Lab-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Bambu Lab">
+  <img src="https://img.shields.io/badge/Bambu%20Studio-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Bambu Studio">
+  <img src="https://img.shields.io/badge/Creality%20Ender-000000?style=for-the-badge&logo=creality&logoColor=white" alt="Creality Ender">
+  <img src="https://img.shields.io/badge/Creality%20Print-000000?style=for-the-badge&logo=creality&logoColor=white" alt="Creality Print">
+</p>
+
+:::
+

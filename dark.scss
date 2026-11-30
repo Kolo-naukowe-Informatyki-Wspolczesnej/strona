@@ -1,0 +1,43 @@
+/*-- scss:defaults --*/
+$body-bg: #121212;
+$body-color: #e4e4e7;
+$primary: #4ade80;
+$link-color: #86efac;
+$link-hover-color: #bbf7d0;
+$navbar-bg: #005712;
+$footer-bg: #18181b;
+
+/*-- scss:rules --*/
+
+body.quarto-dark a:not(.nav-link):not(.navbar-brand):not(.btn) {
+  color: #86efac !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+body.quarto-dark a:not(.nav-link):not(.navbar-brand):not(.btn):hover {
+  color: #ffffff !important;
+}
+
+.panel-tabset .nav-tabs {
+  border-bottom-color: #3f3f46;
+}
+
+.panel-tabset .nav-tabs .nav-link {
+  color: #e4e4e7 !important;
+}
+
+.panel-tabset .nav-tabs .nav-link:hover {
+  color: #ffffff !important;
+  border-color: #3f3f46;
+}
+
+.panel-tabset .nav-tabs .nav-link.active {
+  color: #ffffff !important;
+  background-color: #18181b !important;
+  border-color: #3f3f46 #3f3f46 #18181b !important;
+}
+
+.panel-tabset .tab-content {
+  border-color: #3f3f46 !important;
+}
