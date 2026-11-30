@@ -4,24 +4,48 @@ description: "Krótkie streszczenie (1–2 zdania), które wyświetli się na li
 author: "Imię i Nazwisko"
 date: "2026-11-30"
 categories: [Aktualności, Poradnik]
-# image: miniaturka.jpg
+# image: assets/miniaturka.jpg
 toc: true
 toc-title: "Spis treści"
 draft: true
 ---
 
-Wstęp wprowadzający czytelnika w temat artykułu lub relacji z wydarzenia.
+::: {.hero-banner}
+**Wstęp / Lead artykułu:** W dwóch lub trzech zdaniach wprowadź czytelnika w temat wpisu, relacji z wydarzenia lub poradnika technicznego.
+:::
 
 ## Pierwsza sekcja główna
 
-Treść pierwszej sekcji. Możesz tutaj opisać przebieg prac, założenia lub kontekst techniczny.
+Treść pierwszej sekcji. Tutaj możesz opisać tło wydarzenia, założenia techniczne albo przebieg warsztatów.
+
+> **Wyróżniony cytat lub kluczowy wniosek:** Miejsce na jedno mocne zdanie podsumowujące najważniejszą myśl tej części tekstu.
 
 ### Podsekcja szczegółowa
 
-* Pierwszy punkt listy
-* Drugi punkt listy
-* Trzeci punkt listy
+* **Punkt pierwszy:** opis pierwszego zagadnienia.
+* **Punkt drugi:** opis drugiego zagadnienia.
+* **Punkt trzeci:** opis trzeciego zagadnienia.
 
-## Druga sekcja główna
+## Druga sekcja główna (porównanie lub podział)
 
-Kolejna część artykułu, np. podsumowanie, wnioski lub dalsze kroki.
+:::: {.columns}
+
+::: {.column width="48%" .info-card}
+### Aspekt / Rozwiązanie A
+Miejsce na opis pierwszej części zagadnienia, narzędzia lub perspektywy.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%" .info-card}
+### Aspekt / Rozwiązanie B
+Miejsce na opis drugiej części zagadnienia, alternatywnego podejścia lub wyników.
+:::
+
+::::
+
+::: {.callout-tip}
+## Podsumowanie i dalsze kroki
+Krótkie zakończenie z najważniejszymi wnioskami, linkiem do materiałów dodatkowych lub zaproszeniem na kolejne spotkanie koła.
+:::

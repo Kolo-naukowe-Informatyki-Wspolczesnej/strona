@@ -4,20 +4,59 @@ description: "Krótki opis (1–2 zdania), który wyświetli się na karcie w si
 author: "Imię i Nazwisko"
 date: "2026-11-30"
 categories: [Mikrokontrolery, Druk 3D]
-# image: miniaturka.jpg
+# image: assets/miniaturka.jpg
+toc: true
+toc-title: "Spis treści"
 draft: true
 ---
 
-## Cel projektu
+::: {.hero-banner}
+Krótki, dwuzdaniowy wstęp prezentujący główną ideę projektu oraz problem, jaki rozwiązuje.
 
-Opisz krótko, jaki problem rozwiązuje projekt i co jest jego głównym założeniem.
+[Repozytorium na GitHubie →](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej){.btn .btn-primary target="_blank"} [Dokumentacja techniczna](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej){.btn .btn-outline-secondary target="_blank"}
+:::
 
-## Wykorzystane technologie i sprzęt
+## Cel i założenia projektu
 
-* **Sprzęt / Mikrokontroler:** np. ESP32, Prusa MK4
-* **Oprogramowanie:** np. C++, PlatformIO, Blender
-* **Repozytorium kodu:** [Link do repozytorium na GitHubie koła](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)
+Opisz szerzej, skąd wziął się pomysł na projekt, jakie są jego główne funkcje oraz dla kogo jest przeznaczony.
 
-## Przebieg prac
+::: {.callout-note}
+## Główne założenie
+Wyróżnij w jednym–dwóch zdaniach najważniejszą cechę lub innowację projektu.
+:::
 
-Opisz etapy powstawania projektu, napotkane wyzwania oraz uzyskane rezultaty.
+## Wykorzystane technologie i architektura
+
+:::: {.columns}
+
+::: {.column width="48%" .info-card}
+### Sprzęt i elektronika
+* **Mikrokontroler / Platforma:** np. ESP32, Arduino, Meta Quest
+* **Czujniki i peryferia:** np. silniki DC, serwomechanizmy, moduły I2S
+* **Mechanika:** np. druk 3D (PET-G / PLA), projekt w CAD
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%" .info-card}
+### Oprogramowanie i narzędzia
+* **Języki programowania:** np. C++, C#, Python
+* **Środowisko / Silnik:** np. PlatformIO, Unity, Blender
+* **Komunikacja / Protokoły:** np. ESP-NOW, Wi-Fi, SPI, I2C
+:::
+
+::::
+
+## Przebieg prac i rezultaty
+
+Opisz kluczowe etapy powstawania projektu, napotkane wyzwania techniczne oraz obecny status (prototyp, testy, gotowa wersja).
+
+* **Etap 1 — Prototypowanie:** krótki opis pierwszych testów.
+* **Etap 2 — Integracja:** połączenie elektroniki, kodu i obudowy.
+* **Etap 3 — Testy i dalszy rozwój:** plany na kolejne usprawnienia.
+
+## Zespół projektowy
+
+* **Rola (np. Elektronika i kod):** [Imię i Nazwisko](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)
+* **Rola (np. Modelowanie 3D / GameDev):** [Imię i Nazwisko](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)

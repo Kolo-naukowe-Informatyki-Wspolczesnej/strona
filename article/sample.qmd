@@ -8,13 +8,15 @@ toc: true
 toc-title: "Spis treści"
 ---
 
-Wstępny akapit wprowadzający w tematykę wpisu. Tutaj przedstawiamy główny cel artykułu lub krótkie podsumowanie wydarzenia organizowanego przez koło naukowe.
+::: {.hero-banner}
+**Wstępny akapit wprowadzający w tematykę wpisu.** Tutaj przedstawiamy główny cel artykułu lub krótkie podsumowanie wydarzenia organizowanego przez Koło Naukowe Informatyki Współczesnej.
+:::
 
 ## Wprowadzenie i założenia
 
 Treść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dzielić tekst na krótsze bloki, aby ułatwić czytanie na ekranach komputerów i urządzeń mobilnych.
 
-> Przykładowy cytat lub wyróżniona myśl przewodnia, która przyciąga wzrok podczas przeglądania wpisu.
+> **Przykładowy cytat lub wyróżniona myśl przewodnia**, która przyciąga wzrok podczas przeglądania wpisu.
 
 ### Główne zagadnienia poruszane we wpisie
 
@@ -24,11 +26,11 @@ Treść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dz
 
 ## Część właściwa — podział na sekcje
 
-W tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto.
+W tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto oraz kafelki `.info-card`.
 
 :::: {.columns}
 
-::: {.column width="48%"}
+::: {.column width="48%" .info-card}
 ### Kolumna pierwsza
 Przykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.
 :::
@@ -36,7 +38,7 @@ Przykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sp
 ::: {.column width="4%"}
 :::
 
-::: {.column width="48%"}
+::: {.column width="48%" .info-card}
 ### Kolumna druga
 Przykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.
 :::
@@ -48,6 +50,7 @@ Przykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoj
 Wewnątrz artykułów możesz również osadzać bloki kodu, tabele porównawcze oraz diagramy Mermaid dokładnie tak samo jak na podstronach projektów.
 :::
 
+::: {.callout-tip}
 ## Podsumowanie
-
-Końcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty Koła Naukowego Informatyki Współczesnej.
+Końcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty **Koła Naukowego Informatyki Współczesnej** — sprawdź zakładkę [Kontakt](../contact.qmd), aby dołączyć.
+:::

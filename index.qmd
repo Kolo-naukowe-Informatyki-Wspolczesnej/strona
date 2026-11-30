@@ -4,16 +4,20 @@ subtitle: "Wydział Nauk Technicznych i Ekonomicznych • Collegium Witelona w L
 page-layout: full
 ---
 
-![Gry i VR](https://img.shields.io/badge/Gry%20i%20VR-8957e5?style=for-the-badge)
-![Grafika 2D i 3D](https://img.shields.io/badge/Grafika%202D%20i%203D-db61a2?style=for-the-badge)
-![Druk 3D](https://img.shields.io/badge/Druk%203D-FA6831?style=for-the-badge)
-![Mikrokontrolery](https://img.shields.io/badge/Mikrokontrolery-00979D?style=for-the-badge)
-
-## O nas
-
+::: {.hero-banner}
 Jesteśmy **Kołem Naukowym Informatyki Współczesnej** działającym przy Zakładzie Informatyki na Wydziale Nauk Technicznych i Ekonomicznych Collegium Witelona.
 
 Tworzą nas pasjonaci **gier komputerowych**, **VR**, **grafiki 2D i 3D**, **druku 3D** oraz **mikrokontrolerów**.
+
+<p>
+  <img src="https://img.shields.io/badge/Gry%20i%20VR-8957e5?style=for-the-badge" alt="Gry i VR">
+  <img src="https://img.shields.io/badge/Grafika%202D%20i%203D-db61a2?style=for-the-badge" alt="Grafika 2D i 3D">
+  <img src="https://img.shields.io/badge/Druk%203D-FA6831?style=for-the-badge" alt="Druk 3D">
+  <img src="https://img.shields.io/badge/Mikrokontrolery-00979D?style=for-the-badge" alt="Mikrokontrolery">
+</p>
+
+[Zobacz nasze projekty →](projects.qmd){.btn .btn-primary} [Dołącz do nas](contact.qmd){.btn .btn-outline-secondary}
+:::
 
 ::: {.callout-note}
 Działamy przy Zakładzie Informatyki, ale nasze projekty łączą informatykę z grafiką, elektroniką i drukiem 3D.
@@ -29,30 +33,26 @@ Tworzymy przestrzeń do wymiany wiedzy i doświadczeń oraz realizacji projektó
 
 :::: {.columns}
 
-::: {.column width="48%"}
-__Gry i VR__
-
+::: {.column width="48%" .info-card}
+#### Gry i VR
 Projektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości.
 
 ---
 
-__Druk 3D__
-
+#### Druk 3D
 Projektujemy i drukujemy własne modele, a pliki gromadzimy w repozytoriach koła.
 :::
 
 ::: {.column width="4%"}
 :::
 
-::: {.column width="48%"}
-__Grafika__
-
+::: {.column width="48%" .info-card}
+#### Grafika 2D i 3D
 Tworzymy modele, tekstury i animacje 2D i 3D.
 
 ---
 
-__Mikrokontrolery__
-
+#### Mikrokontrolery
 Budujemy urządzenia i prototypy sterowane programowo.
 :::
 
@@ -62,7 +62,7 @@ Budujemy urządzenia i prototypy sterowane programowo.
 
 :::: {.columns}
 
-::: {.column width="48%"}
+::: {.column width="48%" .info-card}
 * **1. Praktyka:** rozwijamy umiejętności techniczne członków koła.
 * **2. Współpraca:** dzielimy się wiedzą i pracujemy wspólnie nad projektami.
 :::
@@ -70,7 +70,7 @@ Budujemy urządzenia i prototypy sterowane programowo.
 ::: {.column width="4%"}
 :::
 
-::: {.column width="48%"}
+::: {.column width="48%" .info-card}
 * **3. Innowacje:** realizujemy przedsięwzięcia łączące różne dziedziny informatyki.
 * **4. Doświadczenie:** budujemy portfolio przydatne w pracy zawodowej.
 :::
@@ -79,9 +79,8 @@ Budujemy urządzenia i prototypy sterowane programowo.
 
 ::: {.callout-tip}
 ## Chcesz dołączyć?
-Napisz do nas: [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow@collegiumwitelona.pl) lub odwiedź zakładkę [Kontakt](kontakt.qmd).
+Napisz do nas: [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow@collegiumwitelona.pl) lub odwiedź zakładkę [Kontakt](contact.qmd).
 :::
-
 
 ## Technologie
 
@@ -115,4 +114,3 @@ Napisz do nas: [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow
 </p>
 
 :::
-

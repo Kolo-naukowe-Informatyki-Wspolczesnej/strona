@@ -7,6 +7,16 @@ listing:
   type: grid
   sort: "date desc"
   categories: true
+  sort-ui: true
+  filter-ui: true
   grid-columns: 3
   image-height: 200px
 ---
+
+::: {.hero-banner}
+Tutaj znajdziesz przegląd inicjatyw realizowanych przez **Koło Naukowe Informatyki Współczesnej** — od robotów mobilnych i systemów wbudowanych, przez modele 3D, aż po gry i aplikacje VR.
+
+Masz pomysł na własny projekt i szukasz zespołu lub wsparcia sprzętowego?
+
+[Dołącz do nas](contact.qmd){.btn .btn-primary} [Repozytoria na GitHubie](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej){.btn .btn-outline-secondary target="_blank"}
+:::

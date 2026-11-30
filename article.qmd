@@ -7,5 +7,13 @@ listing:
   type: default
   sort: "date desc"
   categories: true
-  fields: [date, title, description, author, reading-time]
+  sort-ui: true
+  filter-ui: true
+  fields: [image, date, title, description, author, reading-time]
 ---
+
+::: {.hero-banner}
+Dzielimy się wiedzą zdobytą podczas pracy nad projektami, relacjonujemy uczelniane wydarzenia oraz publikujemy poradniki techniczne z zakresu **GameDevu, elektroniki, druku 3D i programowania**.
+
+Masz temat na artykuł lub relację? Skontaktuj się z zarządem koła, aby opublikować swój wpis!
+:::
