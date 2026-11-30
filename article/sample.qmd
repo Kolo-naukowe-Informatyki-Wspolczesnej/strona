@@ -1,0 +1,53 @@
+---
+title: "Warsztaty z druku 3D i prototypowania elektroniki"
+description: "Przykładowy artykuł prezentujący strukturę wpisu z podziałem na sekcje, spisem treści oraz blokami Quarto."
+author: "Mateusz Bogacz-Drewniak"
+date: "2026-11-30"
+categories: [Aktualności, Druk 3D, Mikrokontrolery]
+toc: true
+toc-title: "Spis treści"
+---
+
+Wstępny akapit wprowadzający w tematykę wpisu. Tutaj przedstawiamy główny cel artykułu lub krótkie podsumowanie wydarzenia organizowanego przez koło naukowe.
+
+## Wprowadzenie i założenia
+
+Treść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dzielić tekst na krótsze bloki, aby ułatwić czytanie na ekranach komputerów i urządzeń mobilnych.
+
+> Przykładowy cytat lub wyróżniona myśl przewodnia, która przyciąga wzrok podczas przeglądania wpisu.
+
+### Główne zagadnienia poruszane we wpisie
+
+* **Część teoretyczna:** omówienie podstawowych pojęć i narzędzi.
+* **Część praktyczna:** konfiguracja środowiska oraz pierwsze uruchomienie.
+* **Podsumowanie:** wnioski i materiały do samodzielnej nauki.
+
+## Część właściwa — podział na sekcje
+
+W tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto.
+
+:::: {.columns}
+
+::: {.column width="48%"}
+### Kolumna pierwsza
+Przykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+### Kolumna druga
+Przykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.
+:::
+
+::::
+
+::: {.callout-note}
+## Wskazówka techniczna
+Wewnątrz artykułów możesz również osadzać bloki kodu, tabele porównawcze oraz diagramy Mermaid dokładnie tak samo jak na podstronach projektów.
+:::
+
+## Podsumowanie
+
+Końcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty Koła Naukowego Informatyki Współczesnej.

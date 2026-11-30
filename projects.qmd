@@ -1,0 +1,12 @@
+---
+title: "Nasze projekty"
+subtitle: "Gry, modele 3D, elektronika oraz oprogramowanie tworzone przez członków koła"
+page-layout: full
+listing:
+  contents: projects
+  type: grid
+  sort: "date desc"
+  categories: true
+  grid-columns: 3
+  image-height: 200px
+---

@@ -1,0 +1,11 @@
+---
+title: "Artykuły i aktualności"
+subtitle: "Relacje z wydarzeń, poradniki techniczne oraz publikacje członków koła"
+page-layout: full
+listing:
+  contents: article
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [date, title, description, author, reading-time]
+---

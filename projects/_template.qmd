@@ -1,0 +1,23 @@
+---
+title: "Nazwa projektu"
+description: "Krótki opis (1–2 zdania), który wyświetli się na karcie w siatce projektów."
+author: "Imię i Nazwisko"
+date: "2026-11-30"
+categories: [Mikrokontrolery, Druk 3D]
+# image: miniaturka.jpg
+draft: true
+---
+
+## Cel projektu
+
+Opisz krótko, jaki problem rozwiązuje projekt i co jest jego głównym założeniem.
+
+## Wykorzystane technologie i sprzęt
+
+* **Sprzęt / Mikrokontroler:** np. ESP32, Prusa MK4
+* **Oprogramowanie:** np. C++, PlatformIO, Blender
+* **Repozytorium kodu:** [Link do repozytorium na GitHubie koła](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)
+
+## Przebieg prac
+
+Opisz etapy powstawania projektu, napotkane wyzwania oraz uzyskane rezultaty.

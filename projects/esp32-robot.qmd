@@ -1,0 +1,69 @@
+---
+title: "ESP32 Robot"
+description: "Zdalnie sterowany robot mobilny 2WD oparty o platforme ESP32 i porokół ESP-NOW"
+author: "Mateusz Bogacz-Drewniak, Krystian Bachorski"
+date: "2026-11-30"
+categories: [Mikrokontrolery, ESP32, Druk 3D, ESP-NOW]
+---
+
+**Zdalnie sterowany robot mobilny 2WD oparty na mikrokontrolerach ESP32**, wyposażony w autorski kontroler bezprzewodowy, układ wykonawczy na serwomechanizmie oraz system odtwarzania dźwięku MP3 *(na ten moment gra Macarenę)*
+
+::: {.callout-tip}
+## Dokumentacja techniczna i kod źródłowy
+Szczegółowe schematy połączeń, lista części, instrukcja uruchomienia oraz kod źródłowy znajdują się w dokumentacji i repozytoriach projektu:
+*[Pełna dokumentacja projektu](https://kolo-naukowe-informatyki-wspolczesnej.github.io/esp32_robot_hub/)
+Repozytoria:
+    *[Robot (Odbiornik)](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/esp32-robot)
+    ,
+    *[Konroler (Nadajnik)](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/esp-32-robot-controller) 
+:::
+
+## Idea i możliwości projektu
+Celem projektu było stworzenie od podstaw kompletnego, bezprzewodowego pojazdu mobilnego, który łączy elektronikę, programowanie systemów wbudowanych oraz projektowanie pod druk 3D. Zamiast gotowych modułów Wi-Fi opartych o router, komunikacja odbywa się bezpośrednio między dwoma układami ESP32 za pomocą protokołu **ESP-NOW**, co zapewnia bardzo niskie opóźnienia i natychmiastową reakcję na ruchy drążka.
+
+### Co potrafi robot?
+
+* **Płynne sterowanie i obrót w miejscu:** Napęd różnicowy na dwa koła pozwala zarówno na łagodne pokonywanie zakrętów podczas jazdy, jak i na obrót czołgowy w miejscu przy zerowej prędkości postępowej.
+* **Interaktywny mechanizm i dźwięk:** Wciśnięcie przycisku na kontrolerze uruchamia kilkusekundową sekwencję — robot zatrzymuje się, otwiera pokrywę napędzaną serwomechanizmem i odtwarza plik MP3 z karty microSD przez wbudowany wzmacniacz i głośnik.
+* **Zabezpieczenie Failsafe:** W razie utraty zasięgu lub wyłączenia kontrolera robot automatycznie zatrzymuje silniki po ułamku sekundy, zapobiegając niekontrolowanej jeździe.
+
+## Architektura systemu
+
+Projekt został podzielony na trzy niezależne moduły rozwijane równolegle:
+
+:::: {.columns}
+
+::: {.column width="32%"}
+### 1. Robot (Odbiornik)
+Jednostka mobilna oparta na płytce **ESP32**. Zarządza napędem dwóch silników DC przez mostek H, obsługuje serwomechanizm oraz dekoduje dźwięk z karty pamięci przez cyfrowy wzmacniacz audio. Zasilanie silników zostało odseparowane od elektroniki sterującej, co gwarantuje stabilną pracę bez zakłóceń.
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="32%"}
+### 2. Kontroler (Nadajnik)
+Kompaktowy, bezprzewodowy pad zbudowany na układzie **ESP32-C3 Super Mini** z analogowym joystickiem. Odczytuje wychylenia drążka, filtruje drobne drgania w pozycji spoczynkowej (strefa martwa) i wysyła gotowe komendy sterujące do robota 50 razy na sekundę.
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="32%"}
+### 3. Skorupa (CAD / Druk 3D)
+Autorska obudowa zaprojektowana z myślą o druku 3D, dopasowana wymiarowo do koszyków zasilania, elektroniki, głośnika oraz mechanizmu otwieranego serwem, zapewniająca wygodny dostęp serwisowy do wnętrza konstrukcji.
+:::
+
+::::
+
+## Wykorzystane technologie
+
+* **Mikrokontrolery i komunikacja:** ESP32, ESP32-C3 Super Mini, protokół ESP-NOW
+* **Oprogramowanie:** C++ (framework Arduino), PlatformIO
+* **Elektronika i peryferia:** mostek H L298N, przetwornice step-down, serwomechanizm SG90, wzmacniacz I2S MAX98357A, czytnik kart microSD (SPI)
+* **Mechanika:** projektowanie 3D i druk addytywny (FDM)
+
+## Zespół projektowy
+
+* **Elektronika i oprogramowanie:** [Mateusz Bogacz-Drewniak](https://github.com/mateusz-bogacz-collegiumwitelona/)
+* **Konstrukcja mechaniczna i estetyka:** [Krystian Bachorski](https://github.com/KrystianB-3000)

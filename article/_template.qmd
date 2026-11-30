@@ -1,0 +1,27 @@
+---
+title: "Tytuł artykułu"
+description: "Krótkie streszczenie (1–2 zdania), które wyświetli się na liście artykułów."
+author: "Imię i Nazwisko"
+date: "2026-11-30"
+categories: [Aktualności, Poradnik]
+# image: miniaturka.jpg
+toc: true
+toc-title: "Spis treści"
+draft: true
+---
+
+Wstęp wprowadzający czytelnika w temat artykułu lub relacji z wydarzenia.
+
+## Pierwsza sekcja główna
+
+Treść pierwszej sekcji. Możesz tutaj opisać przebieg prac, założenia lub kontekst techniczny.
+
+### Podsekcja szczegółowa
+
+* Pierwszy punkt listy
+* Drugi punkt listy
+* Trzeci punkt listy
+
+## Druga sekcja główna
+
+Kolejna część artykułu, np. podsumowanie, wnioski lub dalsze kroki.
