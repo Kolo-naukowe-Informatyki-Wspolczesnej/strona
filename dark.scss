@@ -8,7 +8,8 @@ $link-color: #86efac;
 $link-hover-color: #bbf7d0;
 $navbar-bg: #005712;
 $footer-bg: #18181b;
-
+$border-color: #27272a;
+$border-bottom-color: #3f3f46;
 /*-- scss:rules --*/
 
 // nagłówki, linki w treści i przyciski
@@ -22,7 +23,7 @@ body.quarto-dark
   a:not(.nav-link):not(.navbar-brand):not(.btn):not(.quarto-grid-link):not(
     .listing-title a
   ):not(.metadata a) {
-  color: #86efac !important;
+  color: $link-color !important;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -36,15 +37,15 @@ body.quarto-dark
 
 // przycisk obrysowy na ciemnym tle 
 body.quarto-dark .btn-outline-secondary {
-  color: #e4e4e7 !important;
+  color: $body-color !important;
   border-color: #52525b !important;
   background-color: rgba(255, 255, 255, 0.04) !important;
 }
 
 body.quarto-dark .btn-outline-secondary:hover {
   color: #ffffff !important;
-  background-color: #27272a !important;
-  border-color: #86efac !important;
+  background-color: $border-color !important;
+  border-color: $link-color !important;
 }
 
 // hero i info-card
@@ -59,89 +60,89 @@ body.quarto-dark .hero-banner {
 
 // panel tabset
 body.quarto-dark .panel-tabset .nav-tabs {
-  border-bottom-color: #3f3f46;
+  border-bottom-color: $border-bottom-color;
 }
 
 body.quarto-dark .panel-tabset .nav-tabs .nav-link {
-  color: #e4e4e7 !important;
+  color: $body-color !important;
 }
 
 body.quarto-dark .panel-tabset .nav-tabs .nav-link:hover {
   color: #ffffff !important;
-  border-color: #3f3f46;
+  border-color: $border-bottom-color;
 }
 
 body.quarto-dark .panel-tabset .nav-tabs .nav-link.active {
   color: #ffffff !important;
-  background-color: #18181b !important;
-  border-color: #3f3f46 #3f3f46 #18181b !important;
+  background-color: $footer-bg !important;
+  border-color: $border-bottom-color $border-bottom-color $footer-bg !important;
 }
 
 body.quarto-dark .panel-tabset .tab-content {
-  background-color: #18181b;
-  border-color: #27272a !important;
+  background-color: $footer-bg;
+  border-color: $border-color !important;
 }
 
 // karty projektów, artykułuch oraz ikonki filrowania i sortowania
 body.quarto-dark .info-card,
 body.quarto-dark .quarto-grid-item.card,
 body.quarto-dark .quarto-post {
-  background-color: #18181b;
-  border-color: #27272a;
+  background-color: $footer-bg;
+  border-color: $border-color;
 }
 
 body.quarto-dark .info-card:hover,
 body.quarto-dark .quarto-grid-item.card:hover,
 body.quarto-dark .quarto-post:hover {
-  border-color: #4ade80;
+  border-color: $primary;
 }
 
 // podświetlenie tytułów projektów i artykułów po najechaniu
 body.quarto-dark .quarto-grid-item:hover .card-title,
 body.quarto-dark .quarto-post:hover .listing-title a {
-  color: #4ade80 !important;
+  color: $primary !important;
 }
 
 // pola wyszukiwania i sortowania
 body.quarto-dark .quarto-listing-filter input,
 body.quarto-dark .quarto-listing-sort select {
-  background-color: #18181b;
-  color: #e4e4e7;
-  border-color: #3f3f46;
+  background-color: $footer-bg;
+  color: $body-color;
+  border-color: $border-bottom-color;
 }
 
 body.quarto-dark .quarto-listing-sort .input-group-text,
 body.quarto-dark .quarto-listing-filter .input-group-text {
-  background-color: #27272a !important;
-  color: #e4e4e7 !important;
-  border-color: #3f3f46 !important;
+  background-color: $border-color !important;
+  color: $body-color !important;
+  border-color: $border-bottom-color !important;
 }
 
 body.quarto-dark .quarto-listing-sort .input-group-text i,
 body.quarto-dark .quarto-listing-filter .input-group-text i,
 body.quarto-dark .quarto-listing-sort .bi,
 body.quarto-dark .quarto-listing-filter .bi {
-  color: #e4e4e7 !important;
+  color: $body-color !important;
   filter: none !important;
 }
 
 // panel boczny z kategoriami 
 body.quarto-dark .quarto-listing-category .category {
-  color: #e4e4e7;
+  color: $body-color;
 }
 
 body.quarto-dark .quarto-listing-category .category.active {
-  color: #4ade80;
+  color: $primary;
   font-weight: 600;
 }
 
 // footer
 body.quarto-dark .footer {
-  background-color: #18181b !important;
+  background-color: $footer-bg !important;
   color: #a1a1aa !important;
-  border-top: 1px solid #27272a !important;
+  border-top: 1px solid $border-color !important;
 }
 
 body.quarto-dark .footer a {
-  color: #e4e4e7 !important;
+  color: $body-color !important;
 }

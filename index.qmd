@@ -31,9 +31,9 @@ Tworzymy przestrzeń do wymiany wiedzy i doświadczeń oraz realizacji projektó
 
 ### Czym się zajmujemy
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 #### Gry i VR
 Projektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości.
 
@@ -43,10 +43,7 @@ Projektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości
 Projektujemy i drukujemy własne modele, a pliki gromadzimy w repozytoriach koła.
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 #### Grafika 2D i 3D
 Tworzymy modele, tekstury i animacje 2D i 3D.
 
@@ -56,13 +53,13 @@ Tworzymy modele, tekstury i animacje 2D i 3D.
 Budujemy urządzenia i prototypy sterowane programowo.
 :::
 
-::::
+:::
 
 ### Nasze cele
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 **1. Praktyka:** rozwijamy umiejętności techniczne członków koła.
 
 ---
@@ -70,10 +67,7 @@ Budujemy urządzenia i prototypy sterowane programowo.
 **2. Współpraca:** dzielimy się wiedzą i pracujemy wspólnie nad projektami.
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 **3. Innowacje:** realizujemy przedsięwzięcia łączące różne dziedziny informatyki.
 
 ---
@@ -81,7 +75,7 @@ Budujemy urządzenia i prototypy sterowane programowo.
 **4. Doświadczenie:** budujemy portfolio przydatne w pracy zawodowej.
 :::
 
-::::
+:::
 
 ::: {.callout-tip}
 ## Chcesz dołączyć?

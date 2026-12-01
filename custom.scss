@@ -10,7 +10,6 @@ $font-family-sans-serif:
   sans-serif;
 
 $primary: #005712;
-$link-color: #005712;
 $border-radius: 0.75rem;
 $card-border-radius: 0.85rem;
 
@@ -138,9 +137,9 @@ h2,
 }
 
 .panel-tabset .nav-tabs .nav-link.active {
-  background-color: #005712 !important;
+  background-color: $primary !important;
   color: #ffffff !important;
-  border-color: #005712 !important;
+  border-color: $primary !important;
 }
 
 .panel-tabset .tab-content {
@@ -151,7 +150,7 @@ h2,
 }
 
 blockquote {
-  border-left: 4px solid #005712;
+  border-left: 4px solid $primary;
   background-color: rgba(0, 87, 18, 0.04);
   padding: 1rem 1.25rem;
   border-radius: 0 0.75rem 0.75rem 0;
@@ -225,7 +224,7 @@ a.quarto-grid-link,
 
 .quarto-grid-item:hover .card-title,
 .quarto-post:hover .listing-title a {
-  color: #005712;
+  color: $primary;
 }
 
 .quarto-grid-item .card-text,
@@ -251,7 +250,7 @@ a.quarto-grid-link,
 
 // zastępcza miniaturka
 .quarto-post .thumbnail img:not([src]) {
-  background: linear-gradient(135deg, #005712 0%, #00380b 100%)
+  background: linear-gradient(135deg, $primary 0%, #00380b 100%)
     url("assets/logo.svg") center/56px no-repeat;
   min-height: 130px;
 }

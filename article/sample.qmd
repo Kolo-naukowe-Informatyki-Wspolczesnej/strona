@@ -28,22 +28,19 @@ Treść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dz
 
 W tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto oraz kafelki `.info-card`.
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Kolumna pierwsza
 Przykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Kolumna druga
 Przykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.
 :::
 
-::::
+:::
 
 ::: {.callout-note}
 ## Wskazówka techniczna

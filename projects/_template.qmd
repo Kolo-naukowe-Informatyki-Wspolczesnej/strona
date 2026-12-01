@@ -27,26 +27,23 @@ Wyróżnij w jednym–dwóch zdaniach najważniejszą cechę lub innowację proj
 
 ## Wykorzystane technologie i architektura
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Sprzęt i elektronika
 * **Mikrokontroler / Platforma:** np. ESP32, Arduino, Meta Quest
 * **Czujniki i peryferia:** np. silniki DC, serwomechanizmy, moduły I2S
 * **Mechanika:** np. druk 3D (PET-G / PLA), projekt w CAD
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Oprogramowanie i narzędzia
 * **Języki programowania:** np. C++, C#, Python
 * **Środowisko / Silnik:** np. PlatformIO, Unity, Blender
 * **Komunikacja / Protokoły:** np. ESP-NOW, Wi-Fi, SPI, I2C
 :::
 
-::::
+:::
 
 ## Przebieg prac i rezultaty
 

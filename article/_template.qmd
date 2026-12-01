@@ -28,22 +28,19 @@ Treść pierwszej sekcji. Tutaj możesz opisać tło wydarzenia, założenia tec
 
 ## Druga sekcja główna (porównanie lub podział)
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Aspekt / Rozwiązanie A
 Miejsce na opis pierwszej części zagadnienia, narzędzia lub perspektywy.
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Aspekt / Rozwiązanie B
 Miejsce na opis drugiej części zagadnienia, alternatywnego podejścia lub wyników.
 :::
 
-::::
+:::
 
 ::: {.callout-tip}
 ## Podsumowanie i dalsze kroki
