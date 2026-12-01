@@ -63,16 +63,22 @@ Budujemy urządzenia i prototypy sterowane programowo.
 :::: {.columns}
 
 ::: {.column width="48%" .info-card}
-* **1. Praktyka:** rozwijamy umiejętności techniczne członków koła.
-* **2. Współpraca:** dzielimy się wiedzą i pracujemy wspólnie nad projektami.
+**1. Praktyka:** rozwijamy umiejętności techniczne członków koła.
+
+---
+
+**2. Współpraca:** dzielimy się wiedzą i pracujemy wspólnie nad projektami.
 :::
 
 ::: {.column width="4%"}
 :::
 
 ::: {.column width="48%" .info-card}
-* **3. Innowacje:** realizujemy przedsięwzięcia łączące różne dziedziny informatyki.
-* **4. Doświadczenie:** budujemy portfolio przydatne w pracy zawodowej.
+**3. Innowacje:** realizujemy przedsięwzięcia łączące różne dziedziny informatyki.
+
+---
+
+**4. Doświadczenie:** budujemy portfolio przydatne w pracy zawodowej.
 :::
 
 ::::

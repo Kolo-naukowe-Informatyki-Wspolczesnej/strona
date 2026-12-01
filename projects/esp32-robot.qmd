@@ -37,36 +37,24 @@ Celem projektu było stworzenie od podstaw kompletnego, bezprzewodowego pojazdu 
 
 Projekt został podzielony na trzy niezależne moduły rozwijane równolegle:
 
-:::: {.columns}
-
-::: {.column width="32%" .info-card}
+::: {.info-card}
 ### 1. Robot (Odbiornik)
 Jednostka mobilna oparta na płytce **ESP32**. Zarządza napędem dwóch silników DC przez mostek H, obsługuje serwomechanizm oraz dekoduje dźwięk z karty pamięci przez cyfrowy wzmacniacz audio. Zasilanie silników zostało odseparowane od elektroniki sterującej, co gwarantuje stabilną pracę bez zakłóceń.
 :::
 
-::: {.column width="2%"}
-:::
-
-::: {.column width="32%" .info-card}
+::: {.info-card}
 ### 2. Kontroler (Nadajnik)
 Kompaktowy, bezprzewodowy pad zbudowany na układzie **ESP32-C3 Super Mini** z analogowym joystickiem. Odczytuje wychylenia drążka, filtruje drobne drgania w pozycji spoczynkowej (strefa martwa) i wysyła gotowe komendy sterujące do robota 50 razy na sekundę.
 :::
 
-::: {.column width="2%"}
-:::
-
-::: {.column width="32%" .info-card}
+::: {.info-card}
 ### 3. Skorupa (CAD / Druk 3D)
 Autorska obudowa zaprojektowana z myślą o druku 3D, dopasowana wymiarowo do koszyków zasilania, elektroniki, głośnika oraz mechanizmu otwieranego serwem, zapewniająca wygodny dostęp serwisowy do wnętrza konstrukcji.
 :::
 
-::::
+## Wykorzystane technologie i zespół
 
-## Wykorzystane technologie
-
-:::: {.columns}
-
-::: {.column width="48%" .info-card}
+::: {.info-card}
 ### Elektronika i mechanika
 * **Mikrokontrolery i łączność:** ESP32, ESP32-C3 Super Mini, protokół ESP-NOW
 * **Sterowanie i zasilanie:** mostek H L298N, przetwornice step-down, serwomechanizm SG90
@@ -74,14 +62,9 @@ Autorska obudowa zaprojektowana z myślą o druku 3D, dopasowana wymiarowo do ko
 * **Konstrukcja:** projektowanie CAD i druk 3D (FDM)
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.info-card}
 ### Oprogramowanie i zespół
 * **Języki i środowisko:** C++ (framework Arduino), PlatformIO
 * **Elektronika i oprogramowanie:** [Mateusz Bogacz-Drewniak](https://github.com/mateusz-bogacz-collegiumwitelona/)
 * **Konstrukcja mechaniczna i estetyka:** [Krystian Bachorski](https://github.com/KrystianB-3000)
 :::
-
-::::

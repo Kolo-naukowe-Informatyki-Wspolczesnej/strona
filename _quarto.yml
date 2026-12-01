@@ -1,6 +1,8 @@
 project:
   type: website
 
+lang: pl
+
 website:
   title: "Koło Naukowe Informatyki Współczesnej"
   navbar:
@@ -20,8 +22,8 @@ website:
         href: https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej
   page-footer:
     left: |
-      [![Logo KNIW](assets/logo.svg){.footer-logo}](index.qmd)
-      [![Logo Collegium Witelona](assets/logo-nowe.jpg){.footer-logo}](https://collegiumwitelona.pl)
+      [![Logo KNIW](/assets/logo.svg){.footer-logo}](/index.qmd)
+      [![Logo Collegium Witelona](/assets/logo-nowe.jpg){.footer-logo}](https://collegiumwitelona.pl)
     center: "© 2026 Koło Naukowe Informatyki Współczesnej • Collegium Witelona w Legnicy"
     right:
       - icon: github

@@ -10,9 +10,9 @@ Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współprac�
 [Dołącz na serwer Discord →](https://discord.gg/TWOJ-KOD-ZAPROSZENIA){.btn .btn-primary target="_blank"} [Zobacz nasz GitHub](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej){.btn .btn-outline-secondary target="_blank"}
 :::
 
-:::: {.columns}
+::: {.grid}
 
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Zarząd i opiekun naukowy
 
 * **Przewodniczący koła (Mateusz Bogacz-Drewniak):**  
@@ -24,22 +24,17 @@ Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współprac�
 
 ---
 
-::: {.callout-note}
-## Adres uczelni
+#### Adres uczelni
 **Collegium Witelona Uczelnia Państwowa**  
 ul. Sejmowa 5A, 59-220 Legnica *(Zakład Informatyki, WNTiE)*
 :::
-:::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%" .info-card}
+::: {.g-col-12 .g-col-md-6 .info-card}
 ### Lokalizacja
 
-<iframe width="100%" height="360" frameborder="0" src="https://www.openstreetmap.org/export/embed.html?bbox=16.1430%2C51.2015%2C16.1530%2C51.2065&amp;layer=mapnik&amp;marker=51.2040%2C16.1480" style="border-radius: 0.75rem; display: block; margin-bottom: 0.75rem;"></iframe>
+<iframe width="100%" height="340" frameborder="0" src="https://www.openstreetmap.org/export/embed.html?bbox=16.1430%2C51.2015%2C16.1530%2C51.2065&amp;layer=mapnik&amp;marker=51.2040%2C16.1480" style="border-radius: 0.75rem; display: block; margin-bottom: 0.75rem;"></iframe>
 
 [Otwórz większą mapę w nowym oknie ↗](https://www.openstreetmap.org/?mlat=51.2040&mlon=16.1480#map=17/51.2040/16.1480)
 :::
 
-::::
+:::

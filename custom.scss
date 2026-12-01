@@ -200,3 +200,127 @@ body.quarto-dark {
 .footer-logo:hover {
   transform: translateY(-2px);
 }
+
+/* 1. Ukrycie długiej nazwy koła w navbar na telefonach (zostaje samo klikalne logo) */
+@media (max-width: 767.98px) {
+  .navbar-title {
+    display: none !important;
+  }
+
+  .hero-banner {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .hero-banner .btn {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Odstęp między kartami, gdy na telefonie ułożą się jedna pod drugą */
+  .columns .info-card {
+    margin-bottom: 1.25rem;
+  }
+}
+
+/* 2. Zabezpieczenie kart i banera przed wychodzeniem treści poza ramkę */
+.hero-banner,
+.info-card {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.hero-banner img,
+.panel-tabset img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0.35rem;
+}
+
+/* Usunięcie podkreśleń i koloru linku z tekstów wewnątrz kafelków projektów */
+a.quarto-grid-link,
+a.quarto-grid-link:hover,
+.quarto-grid-item a,
+.quarto-grid-item a:hover {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.quarto-grid-item .card-title {
+  font-weight: 700;
+  color: var(--bs-heading-color);
+  transition: color 0.2s ease;
+}
+
+.quarto-grid-item:hover .card-title {
+  color: #005712;
+}
+
+.quarto-grid-item .card-text,
+.quarto-grid-item .listing-description {
+  color: var(--bs-body-color);
+  font-style: normal;
+}
+
+.quarto-grid-item .card-attribution {
+  color: var(--bs-secondary-color);
+  font-size: 0.85rem;
+}
+
+.quarto-post a,
+.quarto-post a:hover,
+.quarto-post .listing-title a,
+.quarto-post .listing-description a,
+.quarto-post .metadata a {
+  text-decoration: none !important;
+  font-style: normal !important;
+}
+
+.quarto-post .listing-title a {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.quarto-post:hover .listing-title a {
+  color: #005712;
+}
+
+.quarto-post .listing-description,
+.quarto-post .listing-description a {
+  color: var(--bs-body-color) !important;
+}
+
+.quarto-post .metadata,
+.quarto-post .metadata a {
+  color: var(--bs-secondary-color) !important;
+  font-size: 0.85rem;
+}
+
+.quarto-post .thumbnail img:not([src]) {
+  background: linear-gradient(135deg, #005712 0%, #00380b 100%)
+    url("assets/logo.svg") center/56px no-repeat;
+  min-height: 130px;
+}
+
+.info-card {
+  margin-bottom: 1.25rem;
+}
+
+.info-card h3:first-child,
+.info-card h4:first-child {
+  margin-top: 0;
+}
+
+.info-card a,
+.callout a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 767.98px) {
+  .info-card iframe {
+    height: 240px !important;
+  }
+}
