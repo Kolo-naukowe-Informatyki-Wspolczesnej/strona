@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/article/sample.html</loc>
+    <lastmod>2026-12-01T22:59:16.580Z</lastmod>
+  </url>
+  <url>
     <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/projects.html</loc>
-    <lastmod>2026-12-01T00:28:45.746Z</lastmod>
+    <lastmod>2026-12-01T22:59:16.581Z</lastmod>
   </url>
   <url>
     <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/article.html</loc>
-    <lastmod>2026-12-01T00:28:45.744Z</lastmod>
+    <lastmod>2026-12-01T22:59:16.580Z</lastmod>
   </url>
   <url>
     <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/contact.html</loc>
-    <lastmod>2026-12-01T00:28:45.746Z</lastmod>
-  </url>
-  <url>
-    <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/article/sample.html</loc>
-    <lastmod>2026-12-01T00:28:45.745Z</lastmod>
+    <lastmod>2026-12-01T22:59:16.581Z</lastmod>
   </url>
   <url>
     <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/index.html</loc>
-    <lastmod>2026-12-01T00:28:45.746Z</lastmod>
+    <lastmod>2026-12-01T22:59:16.581Z</lastmod>
   </url>
   <url>
     <loc>https://Kolo-naukowe-Informatyki-Wspolczesnej.github.io/strona/projects/esp32-robot.html</loc>
-    <lastmod>2026-12-01T00:28:45.746Z</lastmod>
+    <lastmod>2026-12-01T22:59:16.581Z</lastmod>
   </url>
 </urlset>

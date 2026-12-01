@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "article/sample.html",
+    "href": "article/sample.html",
+    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
+    "section": "",
+    "text": "Wstępny akapit wprowadzający w tematykę wpisu. Tutaj przedstawiamy główny cel artykułu lub krótkie podsumowanie wydarzenia organizowanego przez Koło Naukowe Informatyki Współczesnej."
+  },
+  {
+    "objectID": "article/sample.html#wprowadzenie-i-założenia",
+    "href": "article/sample.html#wprowadzenie-i-założenia",
+    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
+    "section": "Wprowadzenie i założenia",
+    "text": "Wprowadzenie i założenia\nTreść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dzielić tekst na krótsze bloki, aby ułatwić czytanie na ekranach komputerów i urządzeń mobilnych.\n\nPrzykładowy cytat lub wyróżniona myśl przewodnia, która przyciąga wzrok podczas przeglądania wpisu.\n\n\nGłówne zagadnienia poruszane we wpisie\n\nCzęść teoretyczna: omówienie podstawowych pojęć i narzędzi.\nCzęść praktyczna: konfiguracja środowiska oraz pierwsze uruchomienie.\nPodsumowanie: wnioski i materiały do samodzielnej nauki."
+  },
+  {
+    "objectID": "article/sample.html#część-właściwa-podział-na-sekcje",
+    "href": "article/sample.html#część-właściwa-podział-na-sekcje",
+    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
+    "section": "Część właściwa — podział na sekcje",
+    "text": "Część właściwa — podział na sekcje\nW tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto oraz kafelki .info-card.\n\n\nKolumna pierwsza\nPrzykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.\n\n\nKolumna druga\nPrzykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.\n\n\n\n\n\n\n\n\nAdnotacjaWskazówka techniczna\n\n\n\nWewnątrz artykułów możesz również osadzać bloki kodu, tabele porównawcze oraz diagramy Mermaid dokładnie tak samo jak na podstronach projektów.\n\n\n\n\n\n\n\n\nWskazówkaPodsumowanie\n\n\n\nKońcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty Koła Naukowego Informatyki Współczesnej — sprawdź zakładkę Kontakt, aby dołączyć."
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Nasze projekty",
@@ -21,27 +42,6 @@
     "text": "Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współpracę? Najszybciej złapiesz nas na uczelnianym serwerze Discord lub mailowo.\nDołącz na serwer Discord → Zobacz nasz GitHub\n\n\n\nZarząd i opiekun naukowy\n\nPrzewodniczący koła (Mateusz Bogacz-Drewniak):\nmateusz.bogacz-drewniak@studenci.collegiumwitelona.pl\nOpiekun naukowy (dr Aleksander Klosow):\naleksander.klosow@collegiumwitelona.pl\nOrganizacja na GitHubie:\nKolo-naukowe-Informatyki-Wspolczesnej\n\n\n\nAdres uczelni\nCollegium Witelona Uczelnia Państwowa\nul. Sejmowa 5A, 59-220 Legnica (Zakład Informatyki, WNTiE)\n\n\n\nLokalizacja\n\n\nOtwórz w Google Maps ↗"
   },
   {
-    "objectID": "article/sample.html",
-    "href": "article/sample.html",
-    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
-    "section": "",
-    "text": "Wstępny akapit wprowadzający w tematykę wpisu. Tutaj przedstawiamy główny cel artykułu lub krótkie podsumowanie wydarzenia organizowanego przez Koło Naukowe Informatyki Współczesnej."
-  },
-  {
-    "objectID": "article/sample.html#wprowadzenie-i-założenia",
-    "href": "article/sample.html#wprowadzenie-i-założenia",
-    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
-    "section": "Wprowadzenie i założenia",
-    "text": "Wprowadzenie i założenia\nTreść pierwszej sekcji rozwijająca temat. W artykułach technicznych warto dzielić tekst na krótsze bloki, aby ułatwić czytanie na ekranach komputerów i urządzeń mobilnych.\n\nPrzykładowy cytat lub wyróżniona myśl przewodnia, która przyciąga wzrok podczas przeglądania wpisu.\n\n\nGłówne zagadnienia poruszane we wpisie\n\nCzęść teoretyczna: omówienie podstawowych pojęć i narzędzi.\nCzęść praktyczna: konfiguracja środowiska oraz pierwsze uruchomienie.\nPodsumowanie: wnioski i materiały do samodzielnej nauki."
-  },
-  {
-    "objectID": "article/sample.html#część-właściwa-podział-na-sekcje",
-    "href": "article/sample.html#część-właściwa-podział-na-sekcje",
-    "title": "Warsztaty z druku 3D i prototypowania elektroniki",
-    "section": "Część właściwa — podział na sekcje",
-    "text": "Część właściwa — podział na sekcje\nW tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto oraz kafelki .info-card.\n\n\n\nKolumna pierwsza\nPrzykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.\n\n\n\n\n\nKolumna druga\nPrzykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.\n\n\n\n\n\n\n\n\n\nAdnotacjaWskazówka techniczna\n\n\n\nWewnątrz artykułów możesz również osadzać bloki kodu, tabele porównawcze oraz diagramy Mermaid dokładnie tak samo jak na podstronach projektów.\n\n\n\n\n\n\n\n\nWskazówkaPodsumowanie\n\n\n\nKońcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty Koła Naukowego Informatyki Współczesnej — sprawdź zakładkę Kontakt, aby dołączyć."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Koło Naukowe Informatyki Współczesnej",
@@ -53,7 +53,7 @@
     "href": "index.html#nasza-misja",
     "title": "Koło Naukowe Informatyki Współczesnej",
     "section": "Nasza misja",
-    "text": "Nasza misja\n\nRozwijamy pasje technologiczne w praktyce, nie tylko na zajęciach.\n\nTworzymy przestrzeń do wymiany wiedzy i doświadczeń oraz realizacji projektów, które łączą teorię z praktyką.\n\nCzym się zajmujemy\n\n\n\nGry i VR\nProjektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości.\n\n\n\nDruk 3D\nProjektujemy i drukujemy własne modele, a pliki gromadzimy w repozytoriach koła.\n\n\n\n\n\nGrafika 2D i 3D\nTworzymy modele, tekstury i animacje 2D i 3D.\n\n\n\nMikrokontrolery\nBudujemy urządzenia i prototypy sterowane programowo.\n\n\n\n\n\nNasze cele\n\n\n1. Praktyka: rozwijamy umiejętności techniczne członków koła.\n\n2. Współpraca: dzielimy się wiedzą i pracujemy wspólnie nad projektami.\n\n\n\n3. Innowacje: realizujemy przedsięwzięcia łączące różne dziedziny informatyki.\n\n4. Doświadczenie: budujemy portfolio przydatne w pracy zawodowej.\n\n\n\n\n\n\n\n\nWskazówkaChcesz dołączyć?\n\n\n\nNapisz do nas: aleksander.klosow@collegiumwitelona.pl lub odwiedź zakładkę Kontakt."
+    "text": "Nasza misja\n\nRozwijamy pasje technologiczne w praktyce, nie tylko na zajęciach.\n\nTworzymy przestrzeń do wymiany wiedzy i doświadczeń oraz realizacji projektów, które łączą teorię z praktyką.\n\nCzym się zajmujemy\n\n\n\nGry i VR\nProjektujemy i programujemy gry oraz doświadczenia w wirtualnej rzeczywistości.\n\n\n\nDruk 3D\nProjektujemy i drukujemy własne modele, a pliki gromadzimy w repozytoriach koła.\n\n\n\n\nGrafika 2D i 3D\nTworzymy modele, tekstury i animacje 2D i 3D.\n\n\n\nMikrokontrolery\nBudujemy urządzenia i prototypy sterowane programowo.\n\n\n\n\n\nNasze cele\n\n\n1. Praktyka: rozwijamy umiejętności techniczne członków koła.\n\n2. Współpraca: dzielimy się wiedzą i pracujemy wspólnie nad projektami.\n\n\n3. Innowacje: realizujemy przedsięwzięcia łączące różne dziedziny informatyki.\n\n4. Doświadczenie: budujemy portfolio przydatne w pracy zawodowej.\n\n\n\n\n\n\n\n\nWskazówkaChcesz dołączyć?\n\n\n\nNapisz do nas: aleksander.klosow@collegiumwitelona.pl lub odwiedź zakładkę Kontakt."
   },
   {
     "objectID": "index.html#technologie",
