@@ -1,4 +1,6 @@
 /*-- scss:defaults --*/
+
+// kolory globalne
 $body-bg: #121212;
 $body-color: #e4e4e7;
 $primary: #4ade80;
@@ -9,69 +11,30 @@ $footer-bg: #18181b;
 
 /*-- scss:rules --*/
 
-body.quarto-dark a:not(.nav-link):not(.navbar-brand):not(.btn) {
-  color: #86efac !important;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-body.quarto-dark a:not(.nav-link):not(.navbar-brand):not(.btn):hover {
-  color: #ffffff !important;
-}
-
-.panel-tabset .nav-tabs {
-  border-bottom-color: #3f3f46;
-}
-
-.panel-tabset .nav-tabs .nav-link {
-  color: #e4e4e7 !important;
-}
-
-.panel-tabset .nav-tabs .nav-link:hover {
-  color: #ffffff !important;
-  border-color: #3f3f46;
-}
-
-.panel-tabset .nav-tabs .nav-link.active {
-  color: #ffffff !important;
-  background-color: #18181b !important;
-  border-color: #3f3f46 #3f3f46 #18181b !important;
-}
-
-.panel-tabset .tab-content {
-  border-color: #3f3f46 !important;
-}
-
-body.quarto-dark .hero-banner {
-  background: linear-gradient(
-    135deg,
-    rgba(0, 87, 18, 0.28) 0%,
-    rgba(24, 24, 27, 0.8) 100%
-  );
-  border-color: rgba(74, 222, 128, 0.2);
-}
-
-body.quarto-dark .info-card,
-body.quarto-dark .quarto-grid-item.card {
-  background-color: #18181b;
-  border-color: #27272a;
-}
-
-body.quarto-dark .info-card:hover,
-body.quarto-dark .quarto-grid-item.card:hover {
-  border-color: #4ade80;
-}
-
-body.quarto-dark .panel-tabset .tab-content {
-  background-color: #18181b;
-  border-color: #27272a !important;
-}
-
+// nagłówki, linki w treści i przyciski
 body.quarto-dark h2,
 body.quarto-dark .h2 {
   border-bottom-color: rgba(74, 222, 128, 0.2);
 }
 
+// podkreślenie i kolorowanie tylko zwykłych linków w treści (z pominięciem kart, list i menu) 
+body.quarto-dark
+  a:not(.nav-link):not(.navbar-brand):not(.btn):not(.quarto-grid-link):not(
+    .listing-title a
+  ):not(.metadata a) {
+  color: #86efac !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+body.quarto-dark
+  a:not(.nav-link):not(.navbar-brand):not(.btn):not(.quarto-grid-link):not(
+    .listing-title a
+  ):not(.metadata a):hover {
+  color: #ffffff !important;
+}
+
+// przycisk obrysowy na ciemnym tle 
 body.quarto-dark .btn-outline-secondary {
   color: #e4e4e7 !important;
   border-color: #52525b !important;
@@ -84,25 +47,62 @@ body.quarto-dark .btn-outline-secondary:hover {
   border-color: #86efac !important;
 }
 
-body.quarto-dark .footer {
-  background-color: #18181b !important;
-  color: #a1a1aa !important;
-  border-top: 1px solid #27272a !important;
+// hero i info-card
+body.quarto-dark .hero-banner {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 87, 18, 0.28) 0%,
+    rgba(24, 24, 27, 0.8) 100%
+  );
+  border-color: rgba(74, 222, 128, 0.2);
 }
 
-body.quarto-dark .footer a {
+// panel tabset
+body.quarto-dark .panel-tabset .nav-tabs {
+  border-bottom-color: #3f3f46;
+}
+
+body.quarto-dark .panel-tabset .nav-tabs .nav-link {
   color: #e4e4e7 !important;
 }
 
+body.quarto-dark .panel-tabset .nav-tabs .nav-link:hover {
+  color: #ffffff !important;
+  border-color: #3f3f46;
+}
+
+body.quarto-dark .panel-tabset .nav-tabs .nav-link.active {
+  color: #ffffff !important;
+  background-color: #18181b !important;
+  border-color: #3f3f46 #3f3f46 #18181b !important;
+}
+
+body.quarto-dark .panel-tabset .tab-content {
+  background-color: #18181b;
+  border-color: #27272a !important;
+}
+
+// karty projektów, artykułuch oraz ikonki filrowania i sortowania
+body.quarto-dark .info-card,
+body.quarto-dark .quarto-grid-item.card,
 body.quarto-dark .quarto-post {
   background-color: #18181b;
   border-color: #27272a;
 }
 
+body.quarto-dark .info-card:hover,
+body.quarto-dark .quarto-grid-item.card:hover,
 body.quarto-dark .quarto-post:hover {
   border-color: #4ade80;
 }
 
+// podświetlenie tytułów projektów i artykułów po najechaniu
+body.quarto-dark .quarto-grid-item:hover .card-title,
+body.quarto-dark .quarto-post:hover .listing-title a {
+  color: #4ade80 !important;
+}
+
+// pola wyszukiwania i sortowania
 body.quarto-dark .quarto-listing-filter input,
 body.quarto-dark .quarto-listing-sort select {
   background-color: #18181b;
@@ -125,6 +125,7 @@ body.quarto-dark .quarto-listing-filter .bi {
   filter: none !important;
 }
 
+// panel boczny z kategoriami 
 body.quarto-dark .quarto-listing-category .category {
   color: #e4e4e7;
 }
@@ -134,6 +135,13 @@ body.quarto-dark .quarto-listing-category .category.active {
   font-weight: 600;
 }
 
-body.quarto-dark .quarto-post:hover .listing-title a {
-  color: #4ade80;
+// footer
+body.quarto-dark .footer {
+  background-color: #18181b !important;
+  color: #a1a1aa !important;
+  border-top: 1px solid #27272a !important;
+}
+
+body.quarto-dark .footer a {
+  color: #e4e4e7 !important;
 }
