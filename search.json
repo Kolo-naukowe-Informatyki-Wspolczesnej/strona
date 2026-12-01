@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Nasze projekty",
+    "section": "",
+    "text": "Tutaj znajdziesz przegląd inicjatyw realizowanych przez Koło Naukowe Informatyki Współczesnej — od robotów mobilnych i systemów wbudowanych, przez modele 3D, aż po gry i aplikacje VR.\nMasz pomysł na własny projekt i szukasz zespołu lub wsparcia sprzętowego?\nDołącz do nas Repozytoria na GitHubie\n\n\n\n\n\n\n\n   \n    \n    \n      Sortuj według\n      Domyślnie\n      \n        Tytuł\n      \n      \n        Data - Od najstarszych\n      \n      \n        Data - Od najnowszych\n      \n      \n        Autor\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nESP32 Robot\n\n\n\nMikrokontrolery\n\nESP32\n\nDruk 3D\n\nESP-NOW\n\n\n\nZdalnie sterowany robot mobilny 2WD oparty o platformę ESP32 i protokół ESP-NOW.\n\n\n\nMateusz Bogacz-Drewniak, Krystian Bachorski\n\n\n30 lis 2026\n\n\n\n\n\n\nBrak pasujących"
+  },
+  {
+    "objectID": "article.html",
+    "href": "article.html",
+    "title": "Artykuły i aktualności",
+    "section": "",
+    "text": "Dzielimy się wiedzą zdobytą podczas pracy nad projektami, relacjonujemy uczelniane wydarzenia oraz publikujemy poradniki techniczne z zakresu GameDevu, elektroniki, druku 3D i programowania.\nMasz temat na artykuł lub relację? Skontaktuj się z zarządem koła, aby opublikować swój wpis!\n\n\n\n\n\n\n\n   \n    \n    \n      Sortuj według\n      Domyślnie\n      \n        Tytuł\n      \n      \n        Data - Od najstarszych\n      \n      \n        Data - Od najnowszych\n      \n      \n        Autor\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWarsztaty z druku 3D i prototypowania elektroniki\n\n\n\nPrzykładowy artykuł prezentujący strukturę wpisu z podziałem na sekcje, spisem treści oraz blokami Quarto.\n\n\n\n\n\n\n30 lis 2026\n\n\nMateusz Bogacz-Drewniak\n\n1 min\n\n\n\n\nBrak pasujących"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Kontakt",
+    "section": "",
+    "text": "Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współpracę? Najszybciej złapiesz nas na uczelnianym serwerze Discord lub mailowo.\nDołącz na serwer Discord → Zobacz nasz GitHub\n\n\n\nZarząd i opiekun naukowy\n\nPrzewodniczący koła (Mateusz Bogacz-Drewniak):\nmateusz.bogacz-drewniak@studenci.collegiumwitelona.pl\nOpiekun naukowy (dr Aleksander Klosow):\naleksander.klosow@collegiumwitelona.pl\nOrganizacja na GitHubie:\nKolo-naukowe-Informatyki-Wspolczesnej\n\n\n\nAdres uczelni\nCollegium Witelona Uczelnia Państwowa\nul. Sejmowa 5A, 59-220 Legnica (Zakład Informatyki, WNTiE)\n\n\n\nLokalizacja\n\n\nOtwórz w Google Maps ↗"
+  },
+  {
     "objectID": "article/sample.html",
     "href": "article/sample.html",
     "title": "Warsztaty z druku 3D i prototypowania elektroniki",
@@ -19,27 +40,6 @@
     "title": "Warsztaty z druku 3D i prototypowania elektroniki",
     "section": "Część właściwa — podział na sekcje",
     "text": "Część właściwa — podział na sekcje\nW tej sekcji prezentujemy bardziej szczegółowy podział zagadnień, wykorzystując natywne elementy układu Quarto oraz kafelki .info-card.\n\n\n\nKolumna pierwsza\nPrzykładowy opis pierwszego aspektu omawianego tematu. Taki układ świetnie sprawdza się przy porównywaniu dwóch rozwiązań lub zestawianiu założeń z wynikami.\n\n\n\n\n\nKolumna druga\nPrzykładowy opis drugiego aspektu. Obie kolumny automatycznie dostosowują swoją szerokość i układają się jedna pod drugą na mniejszych ekranach.\n\n\n\n\n\n\n\n\n\nAdnotacjaWskazówka techniczna\n\n\n\nWewnątrz artykułów możesz również osadzać bloki kodu, tabele porównawcze oraz diagramy Mermaid dokładnie tak samo jak na podstronach projektów.\n\n\n\n\n\n\n\n\nWskazówkaPodsumowanie\n\n\n\nKońcowy akapit z wnioskami oraz zaproszeniem na kolejne spotkania i warsztaty Koła Naukowego Informatyki Współczesnej — sprawdź zakładkę Kontakt, aby dołączyć."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Nasze projekty",
-    "section": "",
-    "text": "Tutaj znajdziesz przegląd inicjatyw realizowanych przez Koło Naukowe Informatyki Współczesnej — od robotów mobilnych i systemów wbudowanych, przez modele 3D, aż po gry i aplikacje VR.\nMasz pomysł na własny projekt i szukasz zespołu lub wsparcia sprzętowego?\nDołącz do nas Repozytoria na GitHubie\n\n\n\n\n\n\n\n   \n    \n    \n      Sortuj według\n      Domyślnie\n      \n        Tytuł\n      \n      \n        Data - Od najstarszych\n      \n      \n        Data - Od najnowszych\n      \n      \n        Autor\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nESP32 Robot\n\n\n\nMikrokontrolery\n\nESP32\n\nDruk 3D\n\nESP-NOW\n\n\n\nZdalnie sterowany robot mobilny 2WD oparty o platformę ESP32 i protokół ESP-NOW.\n\n\n\nMateusz Bogacz-Drewniak, Krystian Bachorski\n\n\n30 lis 2026\n\n\n\n\n\n\nBrak pasujących"
-  },
-  {
-    "objectID": "article.html",
-    "href": "article.html",
-    "title": "Artykuły i aktualności",
-    "section": "",
-    "text": "Dzielimy się wiedzą zdobytą podczas pracy nad projektami, relacjonujemy uczelniane wydarzenia oraz publikujemy poradniki techniczne z zakresu GameDevu, elektroniki, druku 3D i programowania.\nMasz temat na artykuł lub relację? Skontaktuj się z zarządem koła, aby opublikować swój wpis!\n\n\n\n\n\n\n\n   \n    \n    \n      Sortuj według\n      Domyślnie\n      \n        Tytuł\n      \n      \n        Data - Od najstarszych\n      \n      \n        Data - Od najnowszych\n      \n      \n        Autor\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWarsztaty z druku 3D i prototypowania elektroniki\n\n\n\nPrzykładowy artykuł prezentujący strukturę wpisu z podziałem na sekcje, spisem treści oraz blokami Quarto.\n\n\n\n\n\n\n30 lis 2026\n\n\nMateusz Bogacz-Drewniak\n\n1 min\n\n\n\n\nBrak pasujących"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Kontakt",
-    "section": "",
-    "text": "Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współpracę? Najszybciej złapiesz nas na uczelnianym serwerze Discord lub mailowo.\nDołącz na serwer Discord → Zobacz nasz GitHub\n\n\n\nZarząd i opiekun naukowy\n\nPrzewodniczący koła (Mateusz Bogacz-Drewniak):\nmateusz.bogacz-drewniak@studenci.collegiumwitelona.pl\nOpiekun naukowy (dr Aleksander Klosow):\naleksander.klosow@collegiumwitelona.pl\nOrganizacja na GitHubie:\nKolo-naukowe-Informatyki-Wspolczesnej\n\n\n\nAdres uczelni\nCollegium Witelona Uczelnia Państwowa\nul. Sejmowa 5A, 59-220 Legnica (Zakład Informatyki, WNTiE)\n\n\n\nLokalizacja\n\n\nOtwórz większą mapę w nowym oknie ↗"
   },
   {
     "objectID": "index.html",
