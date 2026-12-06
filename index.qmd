@@ -5,6 +5,9 @@ page-layout: full
 ---
 
 ::: {.hero-banner}
+::: {.grid .align-items-center}
+
+::: {.g-col-12 .g-col-md-8}
 Jesteśmy **Kołem Naukowym Informatyki Współczesnej** działającym przy Zakładzie Informatyki na Wydziale Nauk Technicznych i Ekonomicznych Collegium Witelona.
 
 Tworzą nas pasjonaci **gier komputerowych**, **VR**, **grafiki 2D i 3D**, **druku 3D** oraz **mikrokontrolerów**.
@@ -17,6 +20,13 @@ Tworzą nas pasjonaci **gier komputerowych**, **VR**, **grafiki 2D i 3D**, **dru
 </p>
 
 [Zobacz nasze projekty →](projects.qmd){.btn .btn-primary} [Dołącz do nas](contact.qmd){.btn .btn-outline-secondary}
+:::
+
+::: {.g-col-12 .g-col-md-4 .text-center}
+<img src="assets/logo.svg" alt="Logo Koła Naukowego Informatyki Współczesnej" class="hero-main-logo img-fluid">
+:::
+
+:::
 :::
 
 ::: {.callout-note}
@@ -113,4 +123,10 @@ Napisz do nas: [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow
   <img src="https://img.shields.io/badge/Creality%20Print-000000?style=for-the-badge&logo=creality&logoColor=white" alt="Creality Print">
 </p>
 
+## Grafika 2D i 3D
+<p>
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white" alt="GIMP">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+</p>
 :::

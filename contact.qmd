@@ -13,11 +13,11 @@ Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współprac�
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6 .info-card}
-### Zarząd i opiekun naukowy
+### Zarząd i opiekun koła
 
 * **Przewodniczący koła (Mateusz Bogacz-Drewniak):**  
   [mateusz.bogacz-drewniak@studenci.collegiumwitelona.pl](mailto:mateusz.bogacz-drewniak@studenci.collegiumwitelona.pl)
-* **Opiekun naukowy (dr Aleksander Klosow):**  
+* **Opiekun koła (dr Aleksander Klosow):**  
   [aleksander.klosow@collegiumwitelona.pl](mailto:aleksander.klosow@collegiumwitelona.pl)
 * **Organizacja na GitHubie:**  
   [Kolo-naukowe-Informatyki-Wspolczesnej](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)

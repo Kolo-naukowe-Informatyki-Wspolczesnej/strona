@@ -284,6 +284,26 @@ a.quarto-grid-link,
   transform: translateY(-2px);
 }
 
+// logo na stronie głownej
+.hero-main-logo {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
+  transition: transform 0.3s ease;
+}
+
+.hero-main-logo:hover {
+  transform: scale(1.03);
+}
+
+@media (min-width: 768px) {
+  .hero-main-logo {
+    margin-top: 0;
+  }
+}
+
 // responsibility
 @media (max-width: 767.98px) {
   // ukrycie nazwy koła na tel

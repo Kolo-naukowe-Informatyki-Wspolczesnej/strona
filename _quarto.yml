@@ -14,7 +14,7 @@ website:
       - href: projects.qmd
         text: Projekty
       - href: article.qmd
-        text: Artykuły
+        text: Aktualności
       - href: contact.qmd
         text: Kontakt
     right:

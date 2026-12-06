@@ -1,5 +1,5 @@
 ---
-title: "Artykuły i aktualności"
+title: "Aktualności i artykuły"
 subtitle: "Relacje z wydarzeń, poradniki techniczne oraz publikacje członków koła"
 page-layout: full
 listing:
