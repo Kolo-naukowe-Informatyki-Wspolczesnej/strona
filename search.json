@@ -30,7 +30,7 @@
   {
     "objectID": "article.html",
     "href": "article.html",
-    "title": "Artykuły i aktualności",
+    "title": "Aktualności i artykuły",
     "section": "",
     "text": "Dzielimy się wiedzą zdobytą podczas pracy nad projektami, relacjonujemy uczelniane wydarzenia oraz publikujemy poradniki techniczne z zakresu GameDevu, elektroniki, druku 3D i programowania.\nMasz temat na artykuł lub relację? Skontaktuj się z zarządem koła, aby opublikować swój wpis!\n\n\n\n\n\n\n\n   \n    \n    \n      Sortuj według\n      Domyślnie\n      \n        Tytuł\n      \n      \n        Data - Od najstarszych\n      \n      \n        Data - Od najnowszych\n      \n      \n        Autor\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWarsztaty z druku 3D i prototypowania elektroniki\n\n\n\nPrzykładowy artykuł prezentujący strukturę wpisu z podziałem na sekcje, spisem treści oraz blokami Quarto.\n\n\n\n\n\n\n30 lis 2026\n\n\nMateusz Bogacz-Drewniak\n\n1 min\n\n\n\n\nBrak pasujących"
   },
@@ -39,7 +39,7 @@
     "href": "contact.html",
     "title": "Kontakt",
     "section": "",
-    "text": "Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współpracę? Najszybciej złapiesz nas na uczelnianym serwerze Discord lub mailowo.\nDołącz na serwer Discord → Zobacz nasz GitHub\n\n\n\nZarząd i opiekun naukowy\n\nPrzewodniczący koła (Mateusz Bogacz-Drewniak):\nmateusz.bogacz-drewniak@studenci.collegiumwitelona.pl\nOpiekun naukowy (dr Aleksander Klosow):\naleksander.klosow@collegiumwitelona.pl\nOrganizacja na GitHubie:\nKolo-naukowe-Informatyki-Wspolczesnej\n\n\n\nAdres uczelni\nCollegium Witelona Uczelnia Państwowa\nul. Sejmowa 5A, 59-220 Legnica (Zakład Informatyki, WNTiE)\n\n\n\nLokalizacja\n\n\nOtwórz w Google Maps ↗"
+    "text": "Masz pomysł na projekt, chcesz dołączyć do koła lub nawiązać współpracę? Najszybciej złapiesz nas na uczelnianym serwerze Discord lub mailowo.\nDołącz na serwer Discord → Zobacz nasz GitHub\n\n\n\nZarząd i opiekun koła\n\nPrzewodniczący koła (Mateusz Bogacz-Drewniak):\nmateusz.bogacz-drewniak@studenci.collegiumwitelona.pl\nOpiekun koła (dr Aleksander Klosow):\naleksander.klosow@collegiumwitelona.pl\nOrganizacja na GitHubie:\nKolo-naukowe-Informatyki-Wspolczesnej\n\n\n\nAdres uczelni\nCollegium Witelona Uczelnia Państwowa\nul. Sejmowa 5A, 59-220 Legnica (Zakład Informatyki, WNTiE)\n\n\n\nLokalizacja\n\n\nOtwórz w Google Maps ↗"
   },
   {
     "objectID": "index.html",
@@ -60,7 +60,7 @@
     "href": "index.html#technologie",
     "title": "Koło Naukowe Informatyki Współczesnej",
     "section": "Technologie",
-    "text": "Technologie\n\nGry i VRMikrokontrolery i elektronikaDruk 3D"
+    "text": "Technologie\n\nGry i VRMikrokontrolery i elektronikaDruk 3DGrafika 2D i 3D"
   },
   {
     "objectID": "projects/esp32-robot.html",
